@@ -86,7 +86,7 @@ const EN = {
   'exp.teach.desc': 'Teaching web programming with PHP, object-oriented programming, relational databases and C#, with a hands-on, project-based approach.',
   'contact.title': 'Contact',
   'contact.lead': 'Got a project, a job opening or an idea? Reach out and let’s talk.',
-  footer: 'Handcrafted, like good backend.'
+  footer: 'All rights reserved.'
 };
 
 const root = document.documentElement;
